@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nhanes1_medexam_DU4233",
+  "source_file": "data/nhanes/data/DU4233_F.sas",
+  "source_blob_sha": "1e8179686e255e9599d29775b1f5ecd28ae6549a",
+  "source_commit": "117c55c0e1b6a03598bb810d0409749dd4e3dee8",
+  "notes": "NHANES I medical examination loader (PROC FORMAT + DATA step with 545 fixed-column INPUT fields). Only edit: INFILE path replaced by INFILE DATALINES with the first 12 records of data/nhanes/data/DU4233.txt inline; the rest is unchanged."
+}
